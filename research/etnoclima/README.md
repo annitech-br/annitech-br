@@ -21,6 +21,14 @@
 
 ---
 
+## Registro no Zenodo
+
+**[Acessar o registro do White Paper no Zenodo](https://zenodo.org/records/24957494)**
+
+Identificador do registro: `24957494`. O DOI e os metadados do depósito ainda aguardam conferência independente.
+
+---
+
 ## Resumo
 
 O ETNOCLIMA propõe um programa interdisciplinar para investigar o racismo ambiental e as desigualdades socioambientais, desenvolvendo tecnologias para a proteção territorial em cooperação com populações negras, povos originários, comunidades quilombolas e demais povos e comunidades tradicionais. Articula justiça ambiental, clima, epidemiologia ambiental, geotecnologias, engenharia de dados, computação científica, inteligência artificial e sensoriamento comunitário. Define hipóteses refutáveis, estratégias de mensuração, arquitetura verificável e critérios de validação social e técnica. A inovação candidata integra evidência contextualizada, governança comunitária e investigação territorial, distinguindo associação de causalidade e protótipo de sistema validado.
