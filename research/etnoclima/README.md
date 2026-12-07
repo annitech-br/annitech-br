@@ -1,5 +1,7 @@
 # ETNOCLIMA — White Paper
 
+> **Novo repositório dedicado:** [annitech-br/etnoclima](https://github.com/annitech-br/etnoclima). Esta cópia permanece disponível para preservar os endereços anteriormente compartilhados.
+
 **Volume I · Versão 0.5.2 · 7 de dezembro de 2026**
 
 ## Fundamentos epistemológicos, socioambientais, matemáticos e tecnológicos
