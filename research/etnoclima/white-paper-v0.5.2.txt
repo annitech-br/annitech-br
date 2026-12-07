@@ -1,0 +1,1563 @@
+ETNOCLIMA — WHITE PAPER — VOLUME I — v0.5.2
+Versão textual extraída do PDF original, sem revisão editorial. A disposição de tabelas, fórmulas e elementos gráficos pode diferir. O PDF diagramado é a edição de referência.
+
+================ PÁGINA 1 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+
+WHITE PAPER / VOLUME I
+
+
+
+Fundamentos epistemológicos,
+socioambientais, matemáticos e
+tecnológicos
+Racismo ambiental, justiça climática, territorialidades afro-
+indígenas e inovação sociotecnológica
+Fundamentação teórica, formalização matemática e proposição metodológica
+
+Juan Pablo Muniz Pinheiro
+IMOTEC-ETNO-WP-001 | Versão 0.5.2 | 7 de dezembro de 2026
+
+Resumo
+O ETNOCLIMA propõe um programa interdisciplinar para investigar o racismo ambiental e as
+desigualdades socioambientais, desenvolvendo tecnologias para a proteção territorial em
+cooperação com populações negras, povos originários, comunidades quilombolas e demais povos
+e comunidades tradicionais. Articula justiça ambiental, clima, epidemiologia ambiental,
+geotecnologias, engenharia de dados, computação científica, inteligência artificial e
+sensoriamento comunitário. Define hipóteses refutáveis, estratégias de mensuração, arquitetura
+verificável e critérios de validação social e técnica. A inovação candidata integra evidência
+contextualizada, governança comunitária e investigação territorial, distinguindo associação de
+causalidade e protótipo de sistema validado.
+Palavras-chave: racismo ambiental; justiça climática; soberania de dados; inteligência geoespacial; computação
+contextual territorial; inovação tecnológica.
+
+Abstract
+ETNOCLIMA proposes an interdisciplinary research and technology programme on environmental racism, socially
+produced environmental inequalities and community-led territorial protection. It combines climate science,
+environmental justice, geospatial analytics, data engineering, artificial intelligence, contextual evidence and community
+sensing. It establishes falsifiable hypotheses, governance requirements and independent validation criteria. Novelty,
+operational safety and social effectiveness remain empirical questions.
+Natureza: proposta de pesquisa não revisada por pares. Afiliação formal, ORCID e DOI pendentes. Edição 0.5.2:
+correção do nome completo do autor; conteúdo científico da v0.5 preservado. Redação e revisão assistidas por IA;
+aprovação e responsabilidade autoral cabem ao autor.
+
+
+
+
+                                                                                 IMOTEC-ETNO-WP-001 • v0.5.2 | 1
+
+================ PÁGINA 2 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+01 / PROBLEMA E PROPÓSITO
+
+
+
+A questão científica
+O problema do ETNOCLIMA envolve tanto eventos climáticos adversos quanto a distribuição
+desigual da exposição, dos danos, dos recursos de adaptação e da proteção institucional.
+Investiga-se como processos históricos de racialização, expropriação e exclusão territorial
+contribuem para essas desigualdades. O IPCC reconhece que desigualdades persistentes,
+incluindo efeitos do colonialismo, agravam riscos climáticos [1]. A tecnologia é instrumento de
+investigação e, simultaneamente, objeto de pesquisa e desenvolvimento próprio.
+
+Pergunta integradora
+Em quais condições a combinação de dados ambientais, demográficos, históricos e comunitários,
+processados por uma infraestrutura computacional verificável e governada coletivamente,
+melhora a identificação de desigualdades, a confiabilidade das evidências e a capacidade de
+resposta territorial, em comparação com métodos e sistemas existentes?
+
+Objetivos gerais e específicos
+Objetivo geral: desenvolver e avaliar uma infraestrutura de ciência e tecnologia para investigar
+racismo ambiental, injustiças climáticas e desigualdades de proteção territorial, com participação
+comunitária. Objetivos específicos: (i) caracterizar exposição, vulnerabilidade e proteção; (ii) testar
+explicações concorrentes para desigualdades; (iii) construir dados interoperáveis e rastreáveis; (iv)
+investigar métodos computacionais com verificação de contexto; (v) desenvolver protótipos de
+sensoriamento, aplicações offline e comunicação de risco; (vi) avaliar benefícios, danos e
+governança.
+
+Escopo e exclusões
+A cobertura nacional é um horizonte, não uma capacidade já disponível. A pesquisa começa com
+dados sintéticos e fontes públicas cujo uso seja autorizado; pilotos dependerão de pactuação. É
+vedado inferir identidade étnico-racial, divulgar locais sagrados sem autorização ou produzir
+acusações automatizadas. O programa não substitui alertas oficiais. Comunidades são sujeitos de
+direitos e produtoras de conhecimento, com autonomia para decidir se e como participar.
+
+Estrutura do volume
+Parte I (seções 1–13): problema socioambiental, fundamentos, hipóteses, mensuração,
+arquitetura, dados, IA, hardware, governança e execução. Parte II (seções 14–25): especificação
+computacional, quatro provas condicionais, contraexemplos, benchmark e verificação finita.
+Seção 26: bibliografia consolidada.
+
+
+
+
+                                                                     IMOTEC-ETNO-WP-001 • v0.5.2 | 2
+
+================ PÁGINA 3 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+02 / FUNDAMENTOS SOCIOAMBIENTAIS
+
+
+
+Racismo ambiental e justiça climática
+O racismo ambiental é investigado como processo estrutural e institucional pelo qual relações
+racializadas de poder distribuem desigualmente riscos, danos, recursos e poder decisório,
+inclusive sem intenção discriminatória individual explícita. Sua operacionalização requer
+evidências das desigualdades e investigação dos mecanismos históricos, econômicos, territoriais e
+institucionais associados. Bullard [2] e a literatura brasileira de justiça ambiental [3] fundamentam
+esse enquadramento. Diferenças descritivas são relevantes, mas não estabelecem, isoladamente,
+mecanismos causais.
+
+Quatro dimensões da justiça
+
+ Dimensão                Pergunta operacional
+
+                         Quem suporta riscos e danos? Quem recebe infraestrutura, proteção e
+ Distributiva
+                         financiamento?
+
+ Procedimental           Quem define prioridades, participa das decisões e pode contestá-las?
+
+ Reconhecimento          Quais grupos, identidades, territorialidades e necessidades são reconhecidos?
+
+ Epistêmica              Quem pode produzir, validar, interpretar e controlar conhecimentos e dados?
+A primeira tríade dialoga com Schlosberg [4]; a dimensão epistêmica é assumida como extensão
+explícita do programa, vinculada à soberania de dados e aos conhecimentos tradicionais [5–6].
+
+Território e heterogeneidade
+Povos originários, comunidades quilombolas, povos e comunidades de terreiro, ribeirinhas,
+pesqueiras e outras coletividades possuem histórias, direitos, formas de organização e
+territorialidades diversas. Reconhecer diferenças internas, pertencimentos sobrepostos,
+mobilidade e territórios sem delimitação oficial é requisito metodológico. O Decreto nº
+6.040/2007 [7] oferece referência normativa, sem substituir autodenominações, direitos
+específicos e protocolos próprios.
+
+Processos estruturais de vulnerabilização socioambiental
+A investigação concentra-se nas relações históricas, sociais, econômicas e institucionais que
+distribuem desigualmente exposição ambiental, infraestrutura, direitos e proteção. As categorias
+étnico-raciais permitem estudar desigualdades e processos de racialização, sem atribuir
+características intrínsecas às pessoas ou aos povos. Os modelos não devem naturalizar
+desigualdades, estigmatizar territórios, homogeneizar experiências ou inferir pertencimento por
+geolocalização. Reconhecem-se a autonomia, os conhecimentos, as estratégias de adaptação e o
+protagonismo das comunidades.
+
+
+
+
+                                                                     IMOTEC-ETNO-WP-001 • v0.5.2 | 3
+
+================ PÁGINA 4 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+03 / CONTEXTO EMPÍRICO
+
+
+
+Brasil: evidências e lacunas
+O Censo 2022 registrou 1.330.186 pessoas quilombolas e 1.694.836 pessoas indígenas na
+segunda apuração divulgada pelo IBGE [8–9]. São categorias de identificação distintas,
+potencialmente sobrepostas. Nos territórios quilombolas oficialmente delimitados, 90,02% dos
+moradores quilombolas em domicílios particulares permanentes conviviam com precariedade em
+água, esgoto ou coleta de lixo [8]. O dado descreve condições de infraestrutura nesse recorte,
+não atributos da população nem a totalidade das comunidades quilombolas.
+
+ Evidência                     Interpretação e cautela
+
+                               População identificada pelo Censo 2022; a publicação do IBGE deve
+ 1.330.186 quilombolas
+                               acompanhar a versão dos dados.
+
+                               População indígena identificada na segunda apuração; não equivale
+ 1.694.836 pessoas indígenas
+                               apenas à categoria cor ou raça indígena.
+
+                               Condições de saneamento no recorte indicado; não atributo identitário
+ 90,02%
+                               nem prova causal isolada.
+
+
+Lacunas de observação
+A ausência de registro pode refletir cobertura insuficiente, barreiras institucionais, categorias
+administrativas incompletas ou decisão de não divulgar. Ausência de informação não significa
+ausência de comunidade, dano ou risco. Mapas distinguirão zero observado, dado ausente, dado
+suprimido, estimativa e observação válida. Territórios em conflito exigem avaliação de danos
+potenciais da divulgação; a recusa de compartilhar dados não reduzirá prioridade de proteção.
+
+Precedentes brasileiros
+O Mapa de Conflitos Envolvendo Injustiça Ambiental e Saúde no Brasil, desenvolvido pela
+Fiocruz e FASE, documenta conflitos e impactos [10]. O ETNOCLIMA não deve duplicar esse
+acervo nem tratar seus registros como amostra probabilística nacional. O diferencial candidato
+está na integração verificável com séries ambientais, medidas populacionais, análise longitudinal,
+monitoramento comunitário e instrumentos de proteção de dados, mediante acordos e atribuição
+de fontes.
+
+
+
+
+                                                                    IMOTEC-ETNO-WP-001 • v0.5.2 | 4
+
+================ PÁGINA 5 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+04 / ESTADO DA ARTE
+
+
+
+O que existe e o que investigar
+O levantamento dirigido combina referências socioambientais e computacionais. Não é revisão
+sistemática concluída nem busca exaustiva de anterioridade tecnológica. A originalidade do
+ETNOCLIMA será avaliada por comparação com métodos estabelecidos, inclusive combinações
+competentes de ferramentas, e não pelo número de tecnologias reunidas.
+
+ Precedente / tecnologia     Capacidade já estabelecida          Questão a testar
+
+                             Registro de conflitos e saúde       Integração longitudinal e evidência
+ Fiocruz/FASE [10]
+                             ambiental                           contextualizada.
+
+ Cemaden [11] e                                                  Cobertura local, calibração e
+                             Monitoramento e séries espaciais
+ MapBiomas [12]                                                  comparabilidade.
+
+                                                                 Implementação verificável com controle
+ FAIR e CARE [5–6,13]        Gestão e governança de dados
+                                                                 coletivo.
+
+ OGC SensorThings [14]                                           Preservação do contexto em
+                             Interoperabilidade e proveniência
+ e PROV-O [15]                                                   transformações.
+
+ Validity Constraints [16]
+                             Restrições de validade e            Verificação conjunta de validade,
+ e controle de políticas
+                             autorização                         incerteza e uso.
+ [17]
+
+                             Avaliação de incerteza              Integração da incerteza ao ciclo de
+ JCGM GUM [18]
+                             metrológica                         evidência e decisão.
+
+
+Contribuições candidatas
+C1: protocolo territorial que relacione desigualdades de exposição, proteção, cobertura
+informacional e capacidades locais. C2: modelo computacional composicional para preservar
+validade física, temporal, espacial, proveniência e permissões. C3: arquitetura offline de
+observação e devolutiva pactuada. C4: benchmarks comparativos, inclusive resultados negativos.
+Cada contribuição é independente: o fracasso de uma hipótese computacional não invalida a
+pesquisa socioambiental.
+
+Revisão a executar
+Registrar perguntas, bases (SciELO, Scopus ou Web of Science conforme acesso, ACM, IEEE e
+literatura cinzenta), buscas, critérios de inclusão, extração em duplicata e divergências. Incluir
+produção de pesquisadores negros, povos originários e comunidades quilombolas, inclusive
+materiais autorizados fora de indexadores, sem presumir representatividade ou dispensar
+critérios adequados de avaliação. Aplicar PRISMA 2020 [19] quando pertinente. Documentar
+anterioridade; ausência em busca preliminar não prova pioneirismo.
+
+
+
+
+                                                                       IMOTEC-ETNO-WP-001 • v0.5.2 | 5
+
+================ PÁGINA 6 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+05 / HIPÓTESES E MODELO EXPLICATIVO
+
+
+
+Uma agenda refutável
+ Hipótese                     Teste e resultado que a enfraquece
+
+                              Contrastes de exposição/proteção entre recortes definidos; ausência de
+ H1 — Desigualdade            diferença robusta ou alta sensibilidade enfraquece a hipótese naquele
+                              contexto.
+
+                              Documentos, séries temporais e evidência qualitativa sustentam processos de
+ H2 — Mecanismos              exclusão; explicações concorrentes mais consistentes enfraquecem a
+                              atribuição.
+
+                              Núcleo contextual reduz conclusões inválidas e saídas não autorizadas
+ H3 — Computação              perante baseline forte; equivalência com custo menor do baseline enfraquece
+                              a inovação.
+
+                              Rede local melhora cobertura e qualidade observacional; erro,
+ H4 — Sensoriamento
+                              indisponibilidade ou custo excessivos inviabilizam o desenho.
+
+                              Participação e controle pactuados melhoram adequação e contestação; dano,
+ H5 — Governança
+                              coerção ou ausência de benefício impedem expansão.
+
+                              Melhor previsão frente a métodos simples, com calibração, cobertura e
+ H6 — IA e risco
+                              disparidades de erro aceitáveis; falhas graves impedem adoção.
+
+
+Estrutura causal de trabalho
+História fundiária, racialização e decisões institucionais podem influenciar ocupação territorial,
+infraestrutura, proteção pública e condições econômicas, que afetam exposição, vulnerabilidade e
+danos. O perigo físico depende também de meteorologia, relevo, hidrologia e uso do solo. A
+observabilidade depende da rede de sensores, acesso institucional e registro. O grafo causal será
+pactuado com especialistas e participantes; o alvo explicativo são mecanismos e intervenções
+sociais ou ambientais, não efeitos de uma identidade em si.
+Renda, infraestrutura e localização podem ser mediadores ou fatores de confusão, conforme a pergunta. Não ajustar
+automaticamente nem interpretar o contraste residual como medida causal de racismo. Pré-registrar estimandos,
+hipóteses de identificação, ajustes e sensibilidade.
+
+
+
+
+                                                                             IMOTEC-ETNO-WP-001 • v0.5.2 | 6
+
+================ PÁGINA 7 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+06 / MENSURAÇÃO
+
+
+
+Indicadores e inferência territorial
+Para área i e período t, Y é um desfecho ambiental observável (ex.: exposição de domicílio à
+inundação acima de limiar validado); g é uma categoria de identificação registrada de modo
+legítimo ou um recorte territorial, definidos separadamente. N(g, elegível) corresponde às
+unidades elegíveis com observação válida, na mesma unidade de análise do numerador. Grupos
+de pessoas não serão atribuídos a domicílios por localização; recortes territoriais não representam
+automaticamente identidades individuais.
+
+p(g) = n(g, exposto) / N(g, elegível)
+
+Δ = p(g) − p(ref) | RR = p(g) / p(ref), se p(ref) > 0
+
+Δ mede diferença absoluta; RR, razão de proporções. Exigem denominadores, janelas e critérios
+comparáveis. A referência é escolha analítica justificada, não padrão de normalidade. Reportar
+cobertura e ausências; com denominador zero ou cobertura insuficiente, a estimativa
+correspondente é indeterminada. Exemplo sintético: 40/100 domicílios expostos ante 20/100 em
+outro recorte dão Δ = 20 pontos percentuais e RR = 2. Não se trata de resultado empírico nem de
+atribuição racial ou causal.
+
+ Família                        Medida inicial
+
+                                Proporção exposta a inundação, calor, fumaça ou contaminação; por
+ Exposição ambiental
+                                agente e janela.
+
+                                Acesso a saneamento, rotas, alertas, infraestrutura e recursos;
+ Proteção e adaptação
+                                denominadores específicos.
+
+                                Cobertura observacional e registros ausentes ou desatualizados; sem
+ Invisibilidade informacional
+                                inferência de ausência de risco.
+
+ Participação, autonomia e      Controle pactuado, soluções locais, contestação e benefícios; avaliação
+ capacidades                    qualitativa sem ranquear povos.
+
+
+Limites e estratégia de inferência
+Estimar incerteza conforme amostragem, dependência espacial e cobertura; testar escala (MAUP),
+autocorrelação, seleção e ausências não aleatórias. Para causalidade, combinar estudos
+longitudinais, métodos quase-experimentais quando identificáveis, documentos e pesquisa
+participativa. Examinar também capacidades e soluções locais. Índices compostos exigem
+validação de constructo, pesos discutidos e sensibilidade. Não haverá escore de identidade,
+hierarquização de povos ou diagnóstico automático de racismo.
+
+
+
+
+                                                                      IMOTEC-ETNO-WP-001 • v0.5.2 | 7
+
+================ PÁGINA 8 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+07 / ENGENHARIA E TECNOLOGIA
+
+
+
+Arquitetura sociotécnica de referência
+A arquitetura separa coleta, armazenamento, processamento, interpretação e ação. Os nomes
+abaixo são componentes propostos, não produtos operacionais. O núcleo é modular para permitir
+substituição de tecnologias, auditoria independente e implantação local.
+
+ Camada / componente           Função e requisito verificável
+
+                               Sensores e coleta comunitária offline; calibração, fila persistente,
+ Sense + Edge + Mobile
+                               sincronização e tolerância a falhas.
+
+                               Conectores, catálogo, armazenamento de objetos, banco geoespacial,
+ Data
+                               versionamento e qualidade.
+
+                               Contratos de evidência, linhagem, incerteza, políticas de uso e auditoria
+ Core + Evidence
+                               de transformações.
+
+                               Mapas, séries temporais, indicadores, consulta espacial e visualizações
+ Atlas
+                               com resolução autorizada.
+
+                               Previsão ambiental e simulação; calibração, auditoria de vieses,
+ AI + Twin
+                               cobertura e avaliação territorial.
+
+                               Comunicação de risco validada, acessível e integrada aos protocolos
+ Alert
+                               competentes; sem acionamento autônomo inicial.
+
+                               Ambiente isolado de experimentos, conjuntos sintéticos, testes de
+ Lab
+                               segurança e reprodutibilidade.
+
+
+Fluxo de dados e controle
+Aquisição → ingestão → catálogo e armazenamento → transformação contextual → inferência →
+revisão e política de liberação → visualização ou ação autorizada. Metadados e permissões
+acompanham as transições. Separar cálculo e efeito permite impor revisão antes de alerta ou
+divulgação; por si só, não impede bypass. Identificadores sensíveis ficam segregados e não
+alimentam decisões de proteção individual.
+
+Implementação inicial candidata
+PostgreSQL/PostGIS para vetores e metadados; armazenamento de objetos para rasters; Python
+com bibliotecas científicas e geoespaciais; serviços por API e cliente web/mobile offline. Avaliar
+formatos GeoPackage, GeoParquet, COG e STAC, conforme necessidade. A arquitetura admite
+alternativas equivalentes e deve ser escolhida por custo, segurança, manutenção e
+interoperabilidade; não há exigência de fornecedor específico.
+
+
+
+
+                                                                      IMOTEC-ETNO-WP-001 • v0.5.2 | 8
+
+================ PÁGINA 9 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+08 / INFRAESTRUTURA DE DADOS
+
+
+
+Fontes e interoperabilidade
+ Fonte candidata             Dados                              Limitação principal
+
+                             Censo, localidades e recortes      Defasagem censitária, sigilo e
+ IBGE [8–9]
+                             territoriais                       definição dos recortes.
+
+                             Territórios e registros            Status jurídico e cobertura não
+ Funai, INCRA, Palmares
+                             administrativos                    equivalem à autodefinição.
+
+ INMET, Cemaden [11],                                           Densidade de estações, lacunas,
+                             Meteorologia, chuva e hidrologia
+ ANA                                                            calibração e formatos.
+
+ INPE, MapBiomas [12],       Cobertura, queimadas, produtos     Resolução, nuvens, erros de
+ Copernicus/NASA             de satélite                        classificação e escala.
+
+ Fiocruz/FASE [10],                                             Subnotificação, restrições de acesso e
+                             Conflitos, saúde e desastres
+ Datasus, defesa civil                                          comparabilidade.
+
+                                                                Autorização, contextos de produção,
+ Comunidades e sensores      Observação, memória, relatos e
+                                                                segurança e limites de uso; não
+ locais                      medições
+                                                                presumir disponibilidade.
+
+
+Contrato mínimo de ingestão
+Cada conjunto receberá identificador, fonte, versão, instrumento de uso, cobertura, unidade,
+referências espacial e temporal, método, ausências, qualidade e nível de acesso. Para dados de
+identificação, registrar origem legítima, finalidade e restrições sem exigir pertencimento onde
+desnecessário. Transformações terão versão do código, parâmetros, insumos e trilha. Metadados
+também podem revelar informação protegida e só serão expostos após avaliação.
+
+Pipeline e observabilidade
+Ingestão idempotente com checksum, validação de esquema, quarentena para registros
+inconsistentes, reprocessamento por versão e histórico de correções. Harmonizar sistemas de
+referência, fusos, recortes e janelas sem descartar metadados originais. Verificar alterações de
+APIs, licenças e disponibilidade antes da integração: a lista não pressupõe acesso irrestrito ou
+APIs completas. A camada de mapas deve indicar data de atualização, lacunas e incerteza.
+
+
+
+
+                                                                     IMOTEC-ETNO-WP-001 • v0.5.2 | 9
+
+================ PÁGINA 10 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+09 / COMPUTAÇÃO CIENTÍFICA
+
+
+
+Computação Contextual Territorial
+A hipótese computacional é desenvolvida integralmente nas seções 14–25 deste volume. Uma
+observação pode estar numericamente correta, mas inadequada ao cálculo, à conclusão ou à
+divulgação. O modelo representa a evidência como um objeto acompanhado de contexto
+verificável, com semântica de autorização independente da validade científica.
+
+e = (v, d, S, T, U, P, A, Q)
+
+v: valor; d: dimensão física; S: suporte espacial e referência; T: janela e validade temporal; U:
+incerteza e dependências; P: proveniência; A: autorizações de uso; Q: qualidade. Uma
+transformação f é parcial: f(e₁,…,eₙ) somente produz evidência admissível quando seus contratos
+são satisfeitos.
+
+Fragmento formal e garantias condicionais
+Para permissões positivas representadas como conjuntos de pares atômicos (finalidade,
+destinatário), sem exceções ou delegações, a regra Aout ⊆ A₁ ∩ … ∩ Aₙ impede ampliação de
+permissões ao longo de uma transformação. Por indução em um grafo acíclico, cada saída
+permanece contida nas autorizações de todos os ancestrais relevantes. Isso exige mediação de
+todos os caminhos, política correta e ausência de efeitos laterais não modelados; não prova não
+interferência nem segurança integral.
+
+Para uma medição cujo intervalo [l,h] é um limite garantido, a proposição v ≥ θ é sustentada se l ≥
+θ, refutada se h < θ e indeterminada nos demais casos. Intervalos probabilísticos não são limites
+garantidos. O sistema deve separar validade da evidência, estado da proposição e autorização da
+ação. Para propagação de incerteza, considerar covariâncias e evitar assumir independência sem
+justificativa [18].
+
+Linguagem própria: decisão baseada em evidências
+O protótipo DSL 0.1 é exploratório, não prova de necessidade de uma linguagem. Comparar
+Python com unidades, geoprocessamento, proveniência e motor de políticas [17] contra o núcleo
+contextual, incluindo restrições de validade [16]. Se a solução convencional for equivalente,
+priorizar biblioteca ou perfil de integração. Formalização mecanizada e testes de propriedades
+permanecem etapas pendentes; as seções 17–19 e 24 apresentam as demonstrações
+condicionais e o ensaio finito anterior.
+
+
+
+
+                                                                 IMOTEC-ETNO-WP-001 • v0.5.2 | 10
+
+================ PÁGINA 11 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+10 / IA, HARDWARE E CONECTIVIDADE
+
+
+
+Pesquisa tecnológica aplicada
+Inteligência artificial e simulação
+Iniciar com modelos físicos e estatísticos interpretáveis; testar aprendizado de máquina para
+previsão local e classificação ambiental, comparando referências simples. Separar treino e teste
+por espaço e tempo; medir calibração, erro, falsos negativos, incerteza e cobertura por recorte
+autorizado. Auditar vieses, variáveis substitutas e impactos desiguais [32]. Dados étnico-raciais,
+quando necessários e autorizados, servem à investigação de desigualdades e auditoria, não à
+inferência de identidade nem à restrição de proteção. Gêmeos digitais dependem de validação
+física.
+
+Projeto de estação experimental
+
+ Subsistema                  Especificação de pesquisa
+
+                             Chuva, temperatura, umidade e nível hídrico conforme piloto; comparar
+ Sensoriamento
+                             com instrumento de referência.
+
+                             Microcontrolador ou computador de baixo consumo; relógio, buffer local e
+ Edge
+                             identificação de medições.
+
+                             Bateria e solar quando viável; dimensionar autonomia por balanço
+ Energia
+                             energético medido.
+
+                             LoRaWAN, rede celular ou Wi-Fi conforme cobertura e regras locais;
+ Conectividade
+                             envio diferido e deduplicação.
+
+                             Gabinete ambiental, autenticação, firmware assinado, atualização segura e
+ Segurança e manutenção
+                             registro de calibração.
+
+
+Alertas e operação offline
+O aplicativo mantém observações cifradas e mapas autorizados, indica idade dos dados e
+sincroniza de forma idempotente. Alertas iniciais são simulados; em campo, pactuar comunicação,
+acessibilidade, idioma e canais com comunidades e autoridades. Medir alarmes falsos, perdas,
+latência, alcance e compreensão. Falta de conexão ou dados não equivale a segurança; nem a
+prioridade de proteção depende de identidade, cadastro ou compartilhamento de dados.
+
+
+
+
+                                                                   IMOTEC-ETNO-WP-001 • v0.5.2 | 11
+
+================ PÁGINA 12 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+11 / GOVERNANÇA E ÉTICA
+
+
+
+Soberania, direitos e segurança
+CARE [5–6] e FAIR [13] orientam a governança sem substituir acordos específicos. Respeitar os
+direitos dos povos originários sobre seus conhecimentos [31]. A LGPD [21] classifica dados de
+origem racial ou étnica como sensíveis; definir base legal, necessidade, finalidade e
+responsabilidades por fluxo. Autorização coletiva não substitui consentimento individual quando
+exigido, nem o inverso. Acesso público a uma base não elimina riscos de uso secundário.
+
+ Nível de acesso               Regra proposta
+
+                               Agregados e metadados revisados quanto a reidentificação e danos
+ Público
+                               coletivos; suprimir quando necessário.
+
+ Restrito a pesquisa           Acesso nominal, finalidade, prazo, revisão e ambiente controlado.
+
+                               Controle pactuado, devolutivas, correção, restrição de exportação e
+ Comunitário
+                               eventual retirada de permissões.
+
+                               Locais sagrados, pessoas em risco, coordenadas e saberes protegidos:
+ Protegido / não coletar       não coletar por padrão; autorização específica e necessidade
+                               demonstrada.
+
+
+Ameaças e contramedidas
+Considerar extração por usuários internos, reidentificação por cruzamento, adulteração de
+telemetria, abuso de API, vazamento de localização e revogação durante operação offline. Aplicar
+menor privilégio, separação entre organizações, criptografia, logs controlados, chaves rotativas e
+revisão de exportações. Revogação offline tem limites: políticas com prazo curto, bloqueio de
+novas divulgações e reconciliação após conexão, sem prometer apagar cópias externas.
+
+Participação e retorno
+Antes de campo, pactuar representação legítima, participação voluntária, benefícios, autoria e
+custódia; respeitar protocolos próprios, consulta e consentimento aplicáveis, e obter avaliação
+ética quando exigida [33]. Prever recurso, retirada e alternativas à coleta. Não condicionar
+serviços ou proteção à participação. Devolver resultados em formatos acessíveis; não publicar
+saberes ou dados sem autorização. Dados sintéticos e agregados avaliados podem permitir
+auditoria sem violar direitos.
+
+
+
+
+                                                                   IMOTEC-ETNO-WP-001 • v0.5.2 | 12
+
+================ PÁGINA 13 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+12 / AVALIAÇÃO
+
+
+
+Protocolo de validação e critérios de decisão
+O desenho combina avaliação socioambiental, computacional, metrológica e participativa. Cada
+estudo terá protocolo, plano de análise, critérios de inclusão/exclusão e desvios. Definir amostras,
+margens e limiares de disparidade a partir de piloto, poder/precisão, segurança e deliberação com
+participantes, antes do ensaio confirmatório. Distinguir falha de cobertura, erro de modelo e
+desigualdade real de exposição.
+
+ Experimento                  Comparador e métricas
+
+                              Estimativas simples versus modelos espaciais/longitudinais; cobertura,
+ E1 — Exposição e proteção
+                              incerteza, sensibilidade e interpretação participativa.
+
+                              A: pipeline convencional; B: baseline forte com unidades, proveniência,
+ E2 — Núcleo computacional    políticas e restrições; C: núcleo contextual. Aceitação inválida, liberação
+                              indevida, rejeição legítima, custo e latência.
+
+                              Instrumento de referência; viés, RMSE, deriva, perda de pacotes,
+ E3 — Rede de sensores
+                              autonomia e disponibilidade por estação.
+
+                              Modelo simples e método físico; calibração, erro, cobertura e
+ E4 — IA e risco
+                              disparidades, inclusive falsos negativos.
+
+ E5 — Usabilidade e           Processo atual e protótipo pactuado; acessibilidade, autonomia,
+ governança                   benefícios, recurso e danos relatados.
+
+
+Regras de refutação e segurança
+O núcleo só será promovido se reduzir falhas sem degradação além das margens pré-
+especificadas. Testar unidade errada, validade expirada, CRS incompatível, duplicação,
+dependências e revogação. Incluir reidentificação por cruzamento, inferência indevida de
+pertencimento e exclusão territorial. Nenhuma vantagem média compensa falha crítica de
+divulgação, alerta não autorizado ou dano discriminatório grave: bloquear implantação até
+correção e reavaliação.
+
+Reprodutibilidade
+Publicar código autorizado, ambientes, sementes, manifestos, resultados permitidos, scripts,
+intervalos e resultados negativos. Documentar limites de representatividade, grupos não
+avaliáveis e critérios de supressão; preservar privacidade. O ensaio finito da seção 24 não valida
+IA, redes, impactos sociais ou causalidade. Os experimentos confirmatórios não foram realizados.
+
+
+
+
+                                                                      IMOTEC-ETNO-WP-001 • v0.5.2 | 13
+
+================ PÁGINA 14 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+13 / EXECUÇÃO E COOPERAÇÃO
+
+
+
+Do programa científico à tecnologia utilizável
+ Fase                          Entregável e condição de avanço
+
+                               Revisão dirigida ampliada, protocolos, acordos, catálogo e estudo de
+ P0 — Preparação
+                               anterioridade. Aprovação antes de campo.
+
+                               Atlas com dados públicos versionados, pipeline e dataset sintético;
+ P1 — Protótipo científico
+                               verificar rastreabilidade e qualidade.
+
+                               Core e benchmark com oráculo independente; decidir biblioteca, perfil
+ P2 — Núcleo experimental
+                               de integração ou linguagem.
+
+                               Piloto voluntário; estações calibradas, aplicativo offline, devolutivas,
+ P3 — Piloto pactuado
+                               ética aplicável e governança.
+
+                               Resultados replicáveis, análise de custos, riscos, manutenção e
+ P4 — Avaliação e expansão
+                               benefício; expansão somente após validação.
+
+
+Três frentes institucionais, sem subordinação presumida
+Instituto IMOTEC: coordenação científica proposta, metodologia, educação, relações
+comunitárias e cooperação acadêmica. AnniLab: pesquisa tecnológica, prototipagem, hardware,
+computação experimental e validação de conceitos. AnnITech: engenharia de produção,
+infraestrutura, segurança, integração e sustentação. Instrumentos específicos deverão definir
+titularidade, responsabilidades, financiamento e transferência tecnológica; não se presume
+parceria externa ou aprovação já realizada.
+
+Produção e transferência de conhecimento
+Publicações científicas, protocolos, documentação, software, conjuntos sintéticos, capacitação e
+soluções tecnológicas poderão ser produzidos conforme acordos de titularidade, benefícios e
+licenciamento. Depósito científico e DOI dependem de autorização editorial. O GitHub pode
+versionar materiais permitidos, sem substituir revisão por pares nem divulgar dados restritos.
+
+Conclusão
+O ETNOCLIMA articula investigação do racismo ambiental e desenvolvimento tecnológico. A
+proteção territorial e o protagonismo das comunidades orientam requisitos e critérios de valor; a
+tecnologia tem agenda científica própria, avaliada por rigor, utilidade, segurança, equidade e
+governança. A contribuição será demonstrada por evidências comparativas e participação
+pactuada, não por alegações antecipadas de ineditismo.
+
+
+
+
+                                                                      IMOTEC-ETNO-WP-001 • v0.5.2 | 14
+
+================ PÁGINA 15 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+14 / PARTE II · QUESTÃO COMPUTACIONAL
+
+
+
+
+Problema, escopo e tese refutável
+Esta parte especifica a hipótese H3 da Parte I. As quatro sub-hipóteses HC1–HC4 detalham
+integridade, governança, reprodução e custo de engenharia; não constituem uma segunda
+pesquisa editorialmente separada. As definições e resultados exploratórios foram incorporados da
+versão 0.2.
+
+Uma observação ambiental pode ser numericamente correta e inadequada para uma decisão:
+unidade incompatível, referência vertical distinta, janela expirada, qualidade insuficiente ou
+autorização limitada. Pipelines heterogêneos podem preservar números e perder contexto. O
+problema não é a inexistência de mecanismos isolados, mas verificar se uma composição explícita
+fornece vantagens frente à integração competente desses mecanismos.
+
+O IPCC reconhece conhecimentos indígenas e locais na adaptação [20]. Early Warnings for All
+organiza proteção em quatro pilares [22]. A justiça ambiental inclui distribuição, reconhecimento
+e participação [4]. Esses fundamentos orientam requisitos sociais, sem provar a hipótese
+computacional ou reduzir conhecimentos tradicionais a insumos de dados.
+
+Questão principal
+Em pipelines hidrometeorológicos com falhas controladas, um núcleo de evidências com
+contratos composicionais reduz aceitação de conclusões inválidas e liberações não autorizadas,
+mantendo custo operacional e rejeição de casos legítimos aceitáveis, em comparação com um
+workflow convencional fortemente validado?
+
+Hipótese                  Evidência que pode refutá-la
+
+HC1 — Integridade         Taxa de aceitação inválida não melhora frente ao comparador forte.
+
+                          Liberações indevidas persistem ou bloqueios legítimos aumentam além da
+HC2 — Governança
+                          margem pré-registrada.
+
+HC3 — Reprodução          Linhagem e reprodução não melhoram sob o mesmo contrato de artefatos.
+
+HC4 — Engenharia          Benefício não compensa latência, memória e esforço de manutenção.
+
+Escopo inicial e não objetivos
+Medições hidrometeorológicas sintéticas ou públicas autorizadas; transformações determinísticas
+em grafos acíclicos; proposições de limiar e decisões simuladas. Exclui inferência automática de
+pertencimento ou de mecanismos de racismo ambiental, previsão inédita, atuação de sirenes,
+certificação e garantia de ausência de risco. Dados comunitários exigem acordo. Eficácia social
+requer validação própria.
+
+
+
+
+                                                                  IMOTEC-ETNO-WP-001 • v0.5.2 | 15
+
+================ PÁGINA 16 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+15 / ESTADO DA ARTE
+
+
+
+
+Anterioridade: o que não é novo
+Levantamento narrativo dirigido, com fontes acadêmicas e técnicas identificáveis. Não é revisão
+sistemática concluída. O quadro delimita capacidades existentes e evita alegações de ineditismo
+por simples integração.
+
+Precedente                       Capacidade estabelecida / questão em aberto
+
+                                 Tipagem dimensional. Investigar se contratos contextuais acrescentam
+Kennedy [23]; F# [24]
+                                 garantias além de tipos e verificações convencionais.
+
+Myers e Liskov [25]; Byun et     Controle descentralizado e finalidade de acesso. Não reivindicar
+al. [26]                         controle de fluxo ou finalidade como novidade.
+
+PROV-O [15]; Green et al.        Linhagem interoperável e álgebra de proveniência. O núcleo deve
+[27]                             reutilizar essas ideias, não confundir rastreabilidade com veracidade.
+
+                                 Restrições de validade em workflows científicos. Comparador central:
+Schintke et al. [16]             verificar se contratos compostos e fronteira de ação acrescentam
+                                 capacidade mensurável.
+
+Policy Propagation Rules [28];   Propagação, representação e avaliação de políticas. Necessário
+ODRL [29]; OPA [17]              comparar semânticas de obrigações, finalidade e uso derivado.
+
+OGC SensorThings [14]; GUM       Observações e metrologia. Compatibilidade de formato não implica
+[18]                             admissibilidade científica.
+
+                                 Verificação em execução e resultados inconclusivos. Não reivindicar
+Bauer et al. [30]
+                                 lógica trivalente como novidade.
+
+                                 Reuso responsável e autoridade coletiva. Uma política executável não
+FAIR e CARE [13, 5, 6]
+                                 substitui governança real.
+
+Contribuição candidata
+Contratos de transformação e certificados de decisão vinculados a evidência, política vigente e
+contexto científico, com propagação conservadora verificável. A composição pode ser
+implementada como biblioteca, workflow ou linguagem. A originalidade, se houver, deverá ser
+delimitada por comparação formal e empírica com os precedentes [25, 26, 15, 27, 16, 28, 29, 17,
+14, 18, 30].
+
+
+
+
+                                                                      IMOTEC-ETNO-WP-001 • v0.5.2 | 16
+
+================ PÁGINA 17 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+16 / PROTOCOLO DE REVISÃO
+
+
+
+
+Revisão sistematizada e anterioridade
+A revisão narrativa anterior é ponto de partida, não resultado de uma busca exaustiva. O
+protocolo abaixo deverá ser registrado antes da triagem definitiva. PRISMA 2020 [19] orienta
+transparência do relato; não certifica a qualidade da revisão por si só.
+
+Perguntas e estratégia de busca
+RQ-A: quais modelos preservam conjuntamente contexto físico, espacial, temporal, incerteza,
+proveniência e políticas? RQ-B: quais garantias e limitações são demonstradas? RQ-C: quais
+artefatos permitem replicação e quais mecanismos podem compor o comparador mais forte?
+
+Bases previstas: ACM DL, IEEE Xplore, Scopus ou Web of Science conforme acesso, SciELO,
+OpenAlex/Crossref e literatura técnica W3C, OGC, BIPM. Janela: desde a indexação de cada
+base até a data da busca final. Idiomas iniciais: português, inglês e espanhol; registrar exclusões
+linguísticas.
+  ("scientific workflow" OR "data pipeline") AND ("validity constraint" OR "data quality" OR "provenance")
+
+  ("information flow" OR "usage control" OR "policy propagation") AND (purpose OR provenance OR
+  workflow)
+
+  ("units of measure" OR "refinement types" OR "dependent types") AND (uncertainty OR spatial OR
+  temporal)
+
+  ("early warning" OR climate OR hydrology) AND ("data sovereignty" OR "data governance" OR "decision
+  support")
+
+Seleção, extração e qualidade
+Incluir estudos com modelo, implementação, padrão ou avaliação pertinente; registrar exclusões e
+duplicatas. Dois revisores independentes, divergências por consenso ou terceiro avaliador. Extrair
+garantias, hipóteses, operadores, ameaça, avaliação e artefatos. Avaliar rigor formal, validade
+empírica, reprodutibilidade e limitações de cobertura; não somar notas arbitrárias. Avaliar
+conhecimentos comunitários com critérios apropriados e autorização, sem impor equivalência a
+métodos metrológicos.
+
+Registrar consultas por base, datas, resultados, deduplicação, decisões e fluxograma; buscar
+referências anteriores e posteriores. Publicar protocolo, planilha de extração e limitações. Buscar
+anterioridade no INPI, Espacenet e PATENTSCOPE separadamente, sem equiparar
+patenteabilidade a contribuição acadêmica.
+Situação: protocolo proposto; nenhuma contagem de triagem, cobertura bibliométrica ou conclusão de
+anterioridade é apresentada como realizada.
+
+
+
+
+                                                                       IMOTEC-ETNO-WP-001 • v0.5.2 | 17
+
+================ PÁGINA 18 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+17 / DEFINIÇÕES
+
+
+
+
+Modelo formal: evidência e contexto
+Definição 1. Seja D um grafo dirigido acíclico finito de dependências explícitas. Uma folha
+representa uma observação identificada; um nó interno, uma transformação determinística
+versionada. Uma evidência e é um registro imutável com oito componentes:
+
+                                       e = (v, d, S, T, U, P, A, Q)
+
+Símbolo          Domínio e interpretação
+
+                 Valor representativo e tipo de grandeza (dimensão, unidade, referência e semântica, p.ex.
+v, d
+                 nível versus profundidade).
+
+                 Suporte espacial: geometria, CRS, datum vertical quando aplicável, escala e domínio
+S
+                 observado.
+
+T                Suporte temporal observado e instante de expiração; relógio e zona explicitados.
+
+                 Conjunto de valores possíveis ou modelo probabilístico identificado. No fragmento:
+U
+                 intervalo fechado não vazio.
+
+P                Grafo de linhagem com identificadores de entradas, operador, parâmetros e versão.
+
+                 Conjunto de autorizações atômicas vinculadas a autoridade e política. No fragmento:
+A
+                 relação finalidade × destinatário, com expiração.
+
+                 Vetor de qualidade, calibração, integridade e estados ausentes; nenhum escore universal
+Q
+                 pressuposto.
+
+Contratos e avaliação
+Definição 2. Um operador f possui assinatura de tipos, pré-condição C_f, função de valor, regras
+de suporte e incerteza e política de derivação. C_f é avaliada em {verdadeiro, falso,
+desconhecido}. Somente verdadeiro produz resultado admissível; falso ou desconhecido produz
+diagnóstico tipado. A avaliação exige política atual e relógio confiável; o fragmento não modela
+atualização concorrente.
+
+Domínio restrito: números racionais, intervalos de possibilidade, adição e subtração de grandezas
+lineares compatíveis, sem conversões afins implícitas. O suporte só pode ser combinado se o
+operador declarar e verificar compatibilidade; interseção geométrica sozinha não torna medições
+comparáveis.
+A tupla é uma definição de trabalho. Os resultados seguintes são propriedades do fragmento especificado, não de
+toda implementação possível. Q descreve a qualidade de evidência, não o valor de pessoas, culturas ou
+comunidades. O modelo não formaliza identidade étnico-racial como propriedade inferível de coordenadas.
+
+
+
+
+                                                                         IMOTEC-ETNO-WP-001 • v0.5.2 | 18
+
+================ PÁGINA 19 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+18 / ÁLGEBRA RESTRITA
+
+
+
+
+Transformações, permissões e validade
+Definição 3. Fixe um universo finito Ω de pares (finalidade, destinatário). Seja A(e) subconjunto de
+Ω. Para um nó n com pais p₁,…,pₖ, sem desclassificação, a política local B(n) é também um
+subconjunto de Ω. Seja τ(n) a expiração local, em UTC, ou infinito quando não limitada.
+
+                                   A(n) = B(n) ∩ A(p₁) ∩ … ∩ A(pₖ)
+
+                              exp(n) = min(τ(n), exp(p₁), …, exp(pₖ))
+
+Para folhas, A(n) = B(n) e exp(n) = τ(n). Permitir consulta exige o par exato em A(n), instante t <
+exp(n) e validação de autoridade e versão. Não calcular produtos cartesianos a partir de listas
+independentes de finalidade e destinatário; isso inventaria permissões. Obrigações, proibições
+contextuais, revogações e desclassificação estão fora desta álgebra e exigem extensão explícita.
+
+Proposição 1 — não ampliação no fluxo explícito
+Para toda folha ancestral l de n, vale A(n) ⊆ A(l). Prova: por indução na ordem topológica. A
+propriedade é trivial na folha. No nó interno, A(n) está contido em A(p) para cada pai p, por
+definição de interseção. Para qualquer folha ancestral, existe caminho por algum pai; pela
+hipótese indutiva, A(p) ⊆ A(l). Por transitividade, segue a propriedade. QED.
+
+Proposição 2 — não extensão de validade
+Para toda folha ancestral l, exp(n) ≤ exp(l). Prova: no caso base há igualdade. No passo indutivo, o
+mínimo é menor ou igual à expiração de cada pai, que é menor ou igual à de suas folhas
+ancestrais. QED. Isso não prova frescor físico ou validade de uma previsão, apenas não extensão
+do prazo declarado.
+
+Consequência e limite
+Interseção e mínimo são associativos, comutativos e idempotentes: reagrupamentos preservam
+esses dois componentes quando os mesmos insumos e restrições locais participam. O operador
+completo não é necessariamente associativo: valores, arredondamento, suporte e linhagem
+podem diferir. Não se reivindica uma nova álgebra abstrata; trata-se de aplicação de operações
+conhecidas.
+Hipóteses críticas: dependências completas, autoridade autenticada, ausência de bypass, relógio confiável e
+políticas com semântica restrita. Não há garantia de não interferência.
+
+
+
+
+                                                                          IMOTEC-ETNO-WP-001 • v0.5.2 | 19
+
+================ PÁGINA 20 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+19 / INCERTEZA
+
+
+
+
+Consistência científica e decisão
+Definição 4. Para um intervalo fechado I = [a,b], a semântica é um conjunto de valores possíveis;
+não é um intervalo de confiança. Para dois intervalos I = [a,b] e J = [c,d], adição e subtração são
+definidas como abaixo, desde que tipos e suportes sejam compatíveis.
+
+                      I + J = [a + c, b + d]      ;   I − J = [a − d, b − c]
+
+Proposição 3 — inclusão intervalar. Se x ∈ I e y ∈ J, então a+c ≤ x+y ≤ b+d e a−d ≤ x−y ≤ b−c.
+Prova: somar desigualdades ou usar −d ≤ −y ≤ −c. Por indução estrutural, a inclusão preserva-se
+nas expressões admitidas. A conclusão depende de os intervalos iniciais conterem os valores reais
+e de aritmética exata ou arredondamento para fora. Dependências podem ampliar
+excessivamente os limites: x−x não se reduz automaticamente a zero sob aritmética intervalar
+ingênua.
+
+Para incerteza probabilística, a aproximação GUM [18] u²(y) ≈ JΣJᵀ requer modelo diferenciável,
+covariâncias conhecidas e regime adequado. Não presumir independência, normalidade ou
+cobertura conjunta. A versão intervalar não representa automaticamente probabilidades de
+enchente.
+
+Definição 5 — regra de limiar
+Para a proposição x ≥ θ e I = [a,b], a conclusão é sustentada se a ≥ θ; refutada se b < θ;
+indeterminada nos demais casos. Se evidências independentes admissíveis sustentam e refutam a
+mesma proposição no mesmo contexto, registrar conflito sem média automática. Conflito não
+significa ausência de perigo.
+
+Proposição 4 — correção condicional. Se x ∈ I, então uma conclusão sustentada implica x ≥ θ, e
+uma refutada implica x < θ. Prova direta das desigualdades. O caso indeterminado não implica
+nenhuma das duas. O teorema é sobre uma proposição numérica, não sobre ocorrência de
+desastre ou segurança territorial.
+
+Separação de planos
+Evidência: admissível, inadmissível ou indeterminada. Proposição: sustentada, refutada,
+indeterminada ou conflitante. Ação: permitida, negada ou encaminhada à contingência.
+Autorização de uso é independente da verdade científica. Falta de dados, autorização ou
+conclusão não significa ausência de perigo e não deve bloquear a proteção por protocolos
+oficiais.
+
+
+
+
+                                                                  IMOTEC-ETNO-WP-001 • v0.5.2 | 20
+
+================ PÁGINA 21 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+20 / ADVERSARIEDADE
+
+
+
+
+Contraexemplos e fronteiras de segurança
+Caso adversarial            Por que a garantia ingênua falha / resposta proposta
+
+                            A autoriza (pesquisa, equipe A) e (alerta, equipe B); separar campos e
+Permissões cruzadas
+                            recombinar libera (alerta, equipe A). Usar pares atômicos.
+
+                            Um ramo condicional selecionado por dado restrito revela informação
+Dependência implícita       mesmo se o valor final for público. Registrar dependências de controle ou
+                            restringir a linguagem de operadores.
+
+                            Diferença entre totais pode expor comunidade ou sugerir pertencimento.
+Inferência por agregação    Interseção não garante privacidade; avaliar cruzamentos, supressão e
+                            danos.
+
+Revogação durante           Política válida na coleta pode expirar antes da publicação. Verificar no
+execução                    gateway e rejeitar snapshots vencidos; offline tem limite explícito.
+
+Mesmo CRS, datum            Dois níveis em metros podem ter referências verticais diferentes. Requerer
+distinto                    datum e transformação apropriada.
+
+                            Medições duplicadas parecem independentes. Preservar identidade e
+Dependência de sensor
+                            covariância; não multiplicar confiança artificialmente.
+
+                            Sem telemetria não significa sem risco. Estado indeterminado, diagnóstico
+Ausência de comunicação
+                            de indisponibilidade e contingência local acordada.
+
+                            Hash comprova correspondência a bytes, não veracidade ou autorização.
+Linhagem adulterada         Assinatura, identidade, cadeia de custódia e controle de acesso são
+                            controles separados.
+
+Modelo de ameaça e base confiável
+Adversários: agentes maliciosos, falhas de operação, tentativas de exportação e infraestrutura
+com relógio/rede indisponíveis. A base confiável inclui verificador, registro de operadores,
+autoridade de políticas, relógio e gateway. O fragmento não protege contra comprometimento
+integral, canais laterais, inferência geral ou conluio. Testar bypass, replay, metadados forjados,
+revogação e inferência de atributos por cruzamentos.
+
+
+
+
+                                                                     IMOTEC-ETNO-WP-001 • v0.5.2 | 21
+
+================ PÁGINA 22 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+21 / ARQUITETURA
+
+
+
+
+Da evidência à decisão verificável
+A implementação de referência deve começar como biblioteca e verificador de grafos,
+reutilizando padrões. A linguagem própria fica condicionada à evidência de benefício adicional.
+
+Módulo                        Contrato de implementação
+
+                              Validar esquema, identidade, unidades, relógios, versões e proveniência;
+Ingestão
+                              adaptadores OGC [14].
+
+                              Tipos de grandezas; suportes; intervalos; diagnósticos; estruturas imutáveis;
+Núcleo
+                              operações com contratos.
+
+                              Avaliação topológica, validação de pré-condições, registro de dependências
+Verificador
+                              de dados e controle.
+
+                              Resolver autorização atual; mapear subconjunto de ODRL/OPA [29, 17];
+Políticas
+                              registrar obrigações não suportadas como indeterminadas.
+
+                              Manifesto com hashes, entradas, operador, regras, parâmetros, conclusão,
+Certificado de decisão        validade, política e versão do verificador. Não é certificado legal ou de
+                              segurança.
+
+                              Revalidar política e contexto antes de qualquer efeito; simulador isolado
+Gateway
+                              nesta fase; auditoria de tentativa e resultado.
+
+Especificação de verificação
+Entrada: grafo finito, manifesto de observações, política, contexto da decisão e versão de
+operador. Saída: resultado tipado e justificativas, ou lista de violações. Verificador independente
+deve recalcular as propriedades declaradas do fragmento, sem confiar apenas no manifesto
+produzido pelo executor. Canonicalização, hash e assinaturas identificam artefatos; não
+substituem verificação semântica.
+
+Plano de prova mecanizada
+Formalizar em Lean 4 ou ferramenta equivalente: conjuntos de permissões, validade e semântica
+intervalar racional. Demonstrar as proposições 1–4; usar solver para buscar contraexemplos em
+modelos finitos e testes de propriedades para a implementação. Definir correspondência entre
+especificação e runtime antes de reivindicar correção de código.
+Não foi realizada prova assistida por computador nesta edição. As quatro demonstrações textuais têm premissas
+explícitas e não certificam o runtime.
+
+
+
+
+                                                                        IMOTEC-ETNO-WP-001 • v0.5.2 | 22
+
+================ PÁGINA 23 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+22 / GOVERNANÇA
+
+
+
+
+Legitimidade territorial e justiça climática
+Soberania de dados não se reduz a controle de acesso. CARE [5–6] destaca benefício coletivo,
+autoridade para controlar, responsabilidade e ética. Sua aplicação a povos originários,
+comunidades quilombolas e outras coletividades deve respeitar protocolos próprios e direitos
+específicos [31]. FAIR [13] orienta gestão científica, não publicidade irrestrita. Nenhuma política
+executável substitui direitos, acordos e autonomia.
+
+Governança proposta
+Pactuar finalidade, acesso, autoridades legítimas, revogação, benefícios, autoria e recurso. Não
+exigir informações sagradas, coordenadas sensíveis ou identificadores para a prova de conceito.
+Minimizar, definir retenção, permitir correções e contestação. Avaliar divulgação de agregados e
+cruzamentos; publicar apenas resolução segura. A política técnica traduz parcialmente acordos
+revisáveis, não sua legitimidade.
+
+Diferenciar desigualdade de causalidade
+Acesso a alertas, sensores e investimentos são indicadores possíveis de proteção. Investigar
+racismo ambiental por evidência histórica, institucional, qualitativa e quantitativa, com
+comparações de exposição, escala e contexto, seleção, autocorrelação e ausências. Não atribuir
+identidade, condição individual ou responsabilidade causal a sobreposições cartográficas.
+Diferenças estatísticas não devem ser descartadas por ausência de prova de intenção
+discriminatória.
+
+Segurança climática e uso em campo
+Ações reais exigem calibração, limiares locais validados, protocolos aprovados, redundância,
+comunicação acessível e articulação com instituições e comunidades. A proteção não depende de
+identidade, adesão à pesquisa, compartilhamento de dados ou servidor central. Falha de
+autorização para dados protegidos não pode silenciar alertas oficiais. Testar contingências antes
+de campo.
+
+Avaliação socioambiental independente
+Medir cobertura, compreensão, resposta, distribuição de benefícios e danos, alarmes falsos,
+exclusões e contestação. Investigar heterogeneidade e capacidades locais, com participação na
+interpretação. Desempenho computacional não demonstra redução do racismo ambiental.
+Pesquisa com pessoas deve atender avaliação ética e requisitos jurídicos antes da coleta [33].
+
+
+
+
+                                                                  IMOTEC-ETNO-WP-001 • v0.5.2 | 23
+
+================ PÁGINA 24 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+23 / EXPERIMENTO
+
+
+
+
+Benchmark: desenho e critérios de rejeição
+Três braços com os mesmos operadores, políticas, dados, oráculo e contratos: A — Python com
+validação explícita; B — arquitetura forte com Pint, GeoPandas, OPA, PROV/CWL e restrições de
+validade inspiradas em [16]; C — núcleo ETNOCLIMA. B deverá ser revisado por especialista
+independente. Não limitar artificialmente sua capacidade; relatar esforço para garantir
+equivalência.
+
+Desfecho                  Operacionalização
+
+                          FP: decisões inválidas aceitas / inválidas. FN: admissíveis rejeitadas /
+Integridade científica
+                          admissíveis. Estratificar por falha e severidade.
+
+                          Liberações indevidas e bloqueios indevidos por tentativa elegível; incluir
+Governança
+                          revogação, agregados, inferência e controle implícito.
+
+                          Saídas reproduzidas dentro da tolerância pré-definida / casos reproduzíveis;
+Reprodução
+                          manifesto completo / casos.
+
+                          Latência p50/p95/p99, throughput, pico de memória, energia quando
+Operação
+                          mensurável; tempo de contingência.
+
+                          Tempo e defeitos por tarefa, esforço de manutenção e compreensão de
+Engenharia
+                          diagnósticos; desenho contrabalançado.
+
+Método estatístico
+Fixtures pareadas, oráculo independente, falhas isoladas e combinadas, sementes e versões
+fixadas. Para erros binários pareados: diferenças de proporções com intervalos e McNemar
+quando adequado; dependência por família exige bootstrap agrupado ou modelo equivalente.
+Reportar erros e danos por cenário autorizado e cobertura, sem inferir identidade; amostras
+pequenas exigem cautela e proteção. Latência: quantis e hardware controlado. Pilotar e pré-
+registrar margens, poder e multiplicidade.
+
+Decisão científica
+Se C não reduzir falhas frente a B com margens pré-registradas, ou aumentar rejeições/latência
+além do limite, reformular ou abandonar a hipótese. Benefício localizado não prova superioridade
+geral. Só investigar DSL se testes específicos demonstrarem vantagem sobre biblioteca e
+verificador. Publicar resultados negativos e replicação independente.
+
+
+
+
+                                                                     IMOTEC-ETNO-WP-001 • v0.5.2 | 24
+
+================ PÁGINA 25 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+24 / TESTE LIMITADO
+
+
+
+
+Verificação exploratória e rastreabilidade
+A versão 0.2 registrou uma pequena enumeração exaustiva em Python das propriedades
+elementares das definições 3–5, preservada nesta edição. O objetivo é conferir exemplos
+discretos e detectar erros de formulação, não comparar sistemas implantados. Não é prova
+mecanizada universal.
+
+Propriedade             Domínio enumerado                                      Casos / violações
+
+Interseção              Três subconjuntos de Ω com 3 elementos                 512 / 0
+
+Expiração               Três prazos inteiros em {0,1,2,3}                      64 / 0
+
+                        Todos os intervalos inteiros em [-2,2], com todos os
+Inclusão intervalar                                                            1225 / 0
+                        pares de valores internos
+
+                        Todos os intervalos acima, θ inteiro em [-2,2] e
+Limiar                                                                         175 / 0
+                        todos os valores internos
+
+Pseudocódigo suficiente para reproduzir a enumeração
+P = todos os subconjuntos de {0,1,2}
+para A,B,C em P³: verificar A∩B∩C ⊆ A,B,C
+para a,b,c em {0,1,2,3}³: verificar min(a,b,c) ≤ a,b,c
+I = todos [a,b] com -2 ≤ a ≤ b ≤ 2, a,b inteiros
+para [a,b],[c,d] em I² e x∈[a,b], y∈[c,d] inteiros:
+    verificar a+c ≤ x+y ≤ b+d e a-d ≤ x-y ≤ b-c
+para [a,b] em I, θ∈{-2,…,2}, x∈[a,b] inteiro:
+    verificar (a≥θ implica x≥θ) e (b<θ implica x<θ)
+
+Registro de evidências
+A enumeração verifica operações matemáticas elementares em domínio finito, não políticas
+complexas, vieses, concorrência, sensores, causalidade ou segurança de alertas. O ensaio
+confirmatório da seção 23 não foi executado. A DSL 0.1 não implementa o modelo formal
+completo.
+
+
+
+
+                                                                    IMOTEC-ETNO-WP-001 • v0.5.2 | 25
+
+================ PÁGINA 26 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+25 / MATURIDADE
+
+
+
+
+Portões científicos e critérios de publicação
+Portão                     Evidência exigida / estado
+
+                           Revisão narrativa, problema e hipóteses: entregues nesta edição. Revisão
+G0 — Fundamentação
+                           sistemática e anterioridade: pendentes.
+
+                           Fragmento e quatro provas textuais: entregues. Prova mecanizada e
+G1 — Formalização
+                           extensão de operadores: pendentes.
+
+G2 — Implementação         Runtime, verificador independente, oráculo e testes adversariais: pendentes.
+
+G3 — Comparação            Pré-registro, estudo confirmatório, dados e análise: pendentes.
+
+                           Acordos, autonomia, avaliação ética aplicável, calibração, equidade e
+G4 — Campo
+                           validação climática: pendentes.
+
+G5 — Ciência aberta        Replicação, crítica externa e revisão por pares: pendentes.
+
+Plano de artefatos
+Versionar especificação, dados sintéticos, ambiente, código, testes, scripts, resultados autorizados
+e decisões. Arquivar versões permitidas com DOI quando possível. Não publicar metadados
+sensíveis por reprodutibilidade. Pactuar autoria e contribuição com participantes e pesquisadores;
+reconhecer conhecimentos conforme sua preferência e autorização. Nenhuma parceria ou
+aprovação acadêmica é pressuposta.
+
+Contribuições desta edição
+1. Distinção entre contribuições conhecidas e hipótese composicional. 2. Fragmento matemático
+com autorização relacional, expiração e inclusão intervalar. 3. Propriedades demonstradas sob
+hipóteses delimitadas. 4. Contraexemplos que restringem reivindicações. 5. Protocolo
+comparativo com baseline forte e condições de rejeição. 6. Enumeração exploratória finita e
+reproduzível.
+
+Conclusão
+A proposta é agenda de pesquisa, não teoria inédita estabelecida. Se tecnologias existentes forem
+equivalentes, a contribuição poderá ser um perfil de integração ou estudo empírico, sem nova
+linguagem. O objetivo é produzir conhecimento verificável sobre processos de desigualdade,
+proteção e capacidades territoriais, com autonomia comunitária. Garantias matemáticas não
+demonstram, isoladamente, equidade ou redução do racismo ambiental.
+
+
+
+
+                                                                    IMOTEC-ETNO-WP-001 • v0.5.2 | 26
+
+================ PÁGINA 27 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+26 / REFERÊNCIAS
+
+
+
+Referências científicas e técnicas
+[1] IPCC. Climate Change 2022: Impacts, Adaptation and Vulnerability. Summary for Policymakers. 2022.
+https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/
+[2] BULLARD, R. D. Dumping in Dixie: Race, Class, and Environmental Quality. Westview Press, 1990.
+[3] ACSELRAD, H.; HERCULANO, S.; PÁDUA, J. A. (org.). Justiça ambiental e cidadania. Rio de Janeiro: Relume-
+Dumará, 2004.
+[4] SCHLOSBERG, D. Defining Environmental Justice. Oxford University Press, 2007.
+https://doi.org/10.1093/acprof:oso/9780199286294.001.0001
+[5] CARROLL, S. R. et al. The CARE Principles for Indigenous Data Governance. Data Science Journal, 19, 43, 2020.
+https://doi.org/10.5334/dsj-2020-043
+[6] CARROLL, S. R. et al. Operationalizing the CARE and FAIR Principles for Indigenous data futures. Scientific Data, 8,
+108, 2021. https://doi.org/10.1038/s41597-021-00892-0
+[7] BRASIL. Decreto nº 6.040, de 7 de fevereiro de 2007. Política Nacional de Desenvolvimento Sustentável dos Povos
+e Comunidades Tradicionais. https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6040.htm
+[8] IBGE. O Brasil Quilombola. Resultados do Censo Demográfico 2022. https://www.ibge.gov.br/brasil-quilombola/
+[9] IBGE. O Brasil Indígena. Resultados do Censo Demográfico 2022. https://www.ibge.gov.br/brasil-indigena/
+[10] FIOCRUZ; FASE. Mapa de Conflitos Envolvendo Injustiça Ambiental e Saúde no Brasil.
+https://mapadeconflitos.ensp.fiocruz.br/
+[11] CEMADEN. Mapa Interativo: dados pluviométricos. https://mapainterativo.cemaden.gov.br/
+[12] MAPBIOMAS BRASIL. Plataforma de cobertura e uso da terra. https://brasil.mapbiomas.org/plataforma/
+[13] WILKINSON, M. D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Scientific
+Data, 3, 160018, 2016. https://doi.org/10.1038/sdata.2016.18
+[14] OGC. SensorThings API Part 1: Sensing, version 1.1. OGC 18-088, 2021. https://docs.ogc.org/is/18-088/18-
+088.html
+[15] W3C. PROV-O: The PROV Ontology. Recommendation, 2013. https://www.w3.org/TR/prov-o/
+[16] SCHINTKE, F. et al. Validity constraints for data analysis workflows. Future Generation Computer Systems, 2024.
+https://doi.org/10.1016/j.future.2024.03.037
+[17] OPEN POLICY AGENT. Policy Language. https://www.openpolicyagent.org/docs/policy-language
+[18] JCGM. Evaluation of measurement data — Guide to the expression of uncertainty in measurement. JCGM
+100:2008. https://doi.org/10.59161/JCGM100-2008E
+[19] PAGE, M. J. et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ, 372,
+n71, 2021. https://doi.org/10.1136/bmj.n71
+[20] IPCC. Climate Change 2022: Impacts, Adaptation and Vulnerability. WGII, cap. 1, 2022.
+https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-1/
+[21] BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais.
+https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+[22] UNITED NATIONS. Early Warnings for All. https://www.un.org/en/climatechange/early-warnings-for-all
+[23] KENNEDY, A. J. Programming languages and dimensions. University of Cambridge, 1996.
+https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-391.html
+[24] MICROSOFT. Units of measure (F#). https://learn.microsoft.com/dotnet/fsharp/language-reference/units-of-
+measure
+[25] MYERS, A. C.; LISKOV, B. A model for decentralized information flow control. SOSP, 1997.
+https://www.cs.cornell.edu/andru/papers/iflow-sosp97/paper.html
+[26] BYUN, J.-W.; BERTINO, E.; LI, N. Purpose Based Access Control of Complex Data for Privacy Protection.
+https://www.cerias.purdue.edu/apps/reports_and_papers/view/2810
+
+
+                                                                                IMOTEC-ETNO-WP-001 • v0.5.2 | 27
+
+================ PÁGINA 28 / 28 ================
+
+ETNOCLIMA / CADERNOS DE PESQUISA DO INSTITUTO IMOTEC
+
+
+
+[27] GREEN, T. J.; KARVOUNARAKIS, G.; TANNEN, V. Provenance semirings. PODS, 2007.
+https://doi.org/10.1145/1265530.1265535
+[28] DAGA, E.; GANGEMI, A.; MOTTA, E. Reasoning with data flows and policy propagation rules. Semantic Web, 9(2),
+163–183, 2018. https://doi.org/10.3233/SW-170266
+[29] W3C. ODRL Information Model 2.2. Recommendation, 2018. https://www.w3.org/TR/odrl-model/
+[30] BAUER, A.; LEUCKER, M.; SCHALLHART, C. Runtime verification for LTL and TLTL. ACM TOSEM, 20, 2011.
+https://doi.org/10.1145/2000799.2000800
+[31] UNITED NATIONS. United Nations Declaration on the Rights of Indigenous Peoples. A/RES/61/295, 2007, arts.
+18, 19, 31 e 32. https://mandates.un.org/mandate/A/RES/61/295
+[32] NIST. AI Risk Management Framework (AI RMF 1.0). 2023. https://www.nist.gov/itl/ai-risk-management-
+framework
+[33] BRASIL. Conselho Nacional de Saúde. Resolução nº 510, de 7 de abril de 2016. Ética em pesquisa em ciências
+humanas e sociais, observada a legislação vigente. https://www.gov.br/conselho-nacional-de-saude/pt-br/atos-
+normativos/resolucoes/2016/resolucao-no-510.pdf/view
+Bibliografia consolidada e ampliada com referências de direitos, ética e governança de IA. Levantamento narrativo não
+exaustivo. Revisão sistemática, validação experimental e revisão por pares permanecem pendentes.
+Histórico: v0.1 — proposta computacional; v0.2 — formalização e ensaio finito; v0.3 — fundamentos socioambientais;
+v0.4 — consolidação; v0.5 — revisão epistemológica, ética e metodológica, sem novos resultados empíricos. v0.5.1 —
+identificação autoral e revisão editorial; v0.5.2 — correção do nome completo do autor.
+Citação sugerida: PINHEIRO, Juan Pablo Muniz. ETNOCLIMA: fundamentos epistemológicos, socioambientais,
+matemáticos e tecnológicos. White Paper, volume I, v0.5.2. Rio de Janeiro, 2026. IMOTEC-ETNO-WP-001.
+
+
+
+
+                                                                              IMOTEC-ETNO-WP-001 • v0.5.2 | 28
