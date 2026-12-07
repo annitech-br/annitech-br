@@ -4,13 +4,22 @@
 
 ## Fundamentos epistemológicos, socioambientais, matemáticos e tecnológicos
 
-Racismo ambiental, justiça climática, territorialidades afro-indígenas e inovação sociotecnológica.
+*Racismo ambiental, justiça climática, territorialidades afro-indígenas e inovação sociotecnológica*
 
-**Autor:** Juan Pablo Muniz Pinheiro  
-**Identificador:** IMOTEC-ETNO-WP-001  
-**Série editorial indicada no documento:** Cadernos de Pesquisa do Instituto IMOTEC
+| Identificação | Informação |
+| :--- | :--- |
+| **Autor** | Juan Pablo Muniz Pinheiro |
+| **Série editorial** | Cadernos de Pesquisa do Instituto IMOTEC |
+| **Identificador** | IMOTEC-ETNO-WP-001 |
+| **Edição** | Volume I, v0.5.2 |
+| **Data** | 7 de dezembro de 2026 |
+| **Estado** | Proposta de pesquisa não revisada por pares |
 
-[Leia o White Paper — edição textual de todas as 28 páginas](white-paper-v0.5.2.txt)
+**[Ler Parte I](parte-i.md) · [Ler Parte II](parte-ii.md) · [Referências bibliográficas](referencias.md)**
+
+[Transcrição original das 28 páginas](white-paper-v0.5.2.txt)
+
+---
 
 ## Resumo
 
@@ -18,14 +27,59 @@ O ETNOCLIMA propõe um programa interdisciplinar para investigar o racismo ambie
 
 **Palavras-chave:** racismo ambiental; justiça climática; soberania de dados; inteligência geoespacial; computação contextual territorial; inovação tecnológica.
 
+## Abstract
+
+ETNOCLIMA proposes an interdisciplinary research and technology programme on environmental racism, socially produced environmental inequalities and community-led territorial protection. It combines climate science, environmental justice, geospatial analytics, data engineering, artificial intelligence, contextual evidence and community sensing. It establishes falsifiable hypotheses, governance requirements and independent validation criteria. Novelty, operational safety and social effectiveness remain empirical questions.
+
+---
+
+## Sumário
+
+### Parte I — Fundamentos socioambientais e tecnológicos
+
+- [01. PROBLEMA E PROPÓSITO](parte-i.md#sec-01)
+- [02. FUNDAMENTOS SOCIOAMBIENTAIS](parte-i.md#sec-02)
+- [03. CONTEXTO EMPÍRICO](parte-i.md#sec-03)
+- [04. ESTADO DA ARTE](parte-i.md#sec-04)
+- [05. HIPÓTESES E MODELO EXPLICATIVO](parte-i.md#sec-05)
+- [06. MENSURAÇÃO](parte-i.md#sec-06)
+- [07. ENGENHARIA E TECNOLOGIA](parte-i.md#sec-07)
+- [08. INFRAESTRUTURA DE DADOS](parte-i.md#sec-08)
+- [09. COMPUTAÇÃO CIENTÍFICA](parte-i.md#sec-09)
+- [10. IA, HARDWARE E CONECTIVIDADE](parte-i.md#sec-10)
+- [11. GOVERNANÇA E ÉTICA](parte-i.md#sec-11)
+- [12. AVALIAÇÃO](parte-i.md#sec-12)
+- [13. EXECUÇÃO E COOPERAÇÃO](parte-i.md#sec-13)
+
+### Parte II — Questão computacional
+
+- [14. PARTE II · QUESTÃO COMPUTACIONAL](parte-ii.md#sec-14)
+- [15. ESTADO DA ARTE](parte-ii.md#sec-15)
+- [16. PROTOCOLO DE REVISÃO](parte-ii.md#sec-16)
+- [17. DEFINIÇÕES](parte-ii.md#sec-17)
+- [18. ÁLGEBRA RESTRITA](parte-ii.md#sec-18)
+- [19. INCERTEZA](parte-ii.md#sec-19)
+- [20. ADVERSARIEDADE](parte-ii.md#sec-20)
+- [21. ARQUITETURA](parte-ii.md#sec-21)
+- [22. GOVERNANÇA](parte-ii.md#sec-22)
+- [23. EXPERIMENTO](parte-ii.md#sec-23)
+- [24. TESTE LIMITADO](parte-ii.md#sec-24)
+- [25. MATURIDADE](parte-ii.md#sec-25)
+
+### Bibliografia
+
+- [26. REFERÊNCIAS](referencias.md)
+
+---
+
 ## Como citar
 
-PINHEIRO, Juan Pablo Muniz. *ETNOCLIMA: fundamentos epistemológicos, socioambientais, matemáticos e tecnológicos*. White Paper, v. I, versão 0.5.2. Rio de Janeiro, 2026.
+> PINHEIRO, Juan Pablo Muniz. *ETNOCLIMA: fundamentos epistemológicos, socioambientais, matemáticos e tecnológicos*. White Paper, v. I, versão 0.5.2. Rio de Janeiro, 2026.
 
-## Estado editorial
+## Nota editorial
+
+A edição web reorganiza o conteúdo da versão 0.5.2 em Markdown, com 26 seções, 19 tabelas, equações e referências. Não constitui nova edição científica. O PDF diagramado é a edição de referência e ainda precisa ser anexado neste diretório.
 
 Proposta de pesquisa não revisada por pares. Afiliação formal, ORCID e DOI pendentes. Redação e revisão assistidas por IA; aprovação e responsabilidade autoral cabem ao autor.
-
-A edição textual foi extraída das 28 páginas do PDF original; tabelas, equações e elementos gráficos podem sofrer perdas de disposição. O PDF diagramado permanece a edição de referência e ainda precisa ser anexado neste diretório.
 
 A hospedagem no repositório AnnITech é provisória e não altera a autoria, a identidade editorial nem a afiliação institucional do trabalho. A publicação não estabelece uma licença aberta de reutilização ou transferência de direitos autorais.
