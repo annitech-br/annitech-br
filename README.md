@@ -1,16 +1,20 @@
 <div align="center">
 
+<img src="docs/assets/annitech-logo.svg" width="280" alt="AnnITech">
+
 # AnnITech
 
-**Engineering · Technology · Intelligence**
+**Tecnologia para transformar complexidade em solução.**
 
-Engenharia de software, segurança da informação e desenvolvimento tecnológico.
+Gestão · Software · IA · Automação · Segurança · Dados
+
+GovTech · Terceiro Setor
 
 *Brasil · Desde 2009*
 
-![Engineering](https://img.shields.io/badge/Software-Engineering-243B53?style=flat-square)
-![Security](https://img.shields.io/badge/Security-by%20Design-243B53?style=flat-square)
-![Research](https://img.shields.io/badge/Research-%26%20Development-243B53?style=flat-square)
+![Engineering](https://img.shields.io/badge/Software-Engineering-102A43?style=flat-square)
+![Security](https://img.shields.io/badge/Security-by%20Design-C94B12?style=flat-square)
+![Research](https://img.shields.io/badge/Research-%26%20Development-102A43?style=flat-square)
 
 </div>
 
@@ -66,7 +70,9 @@ A **AnnILab** é a frente experimental e de inovação social da AnnITech, dedic
 - [Segurança e comunicação responsável](SECURITY.md)
 - [Código-fonte do portal institucional](docs/index.html)
 
-A documentação e o portal constituem uma base inicial de evolução institucional. O portal depende da ativação do GitHub Pages para ser acessado como site.
+[Portal institucional — GitHub Pages](https://annitech-br.github.io/annitech-br/)
+
+A identidade visual segue o guia de marca de setembro de 2026.
 
 ## About
 
@@ -78,7 +84,7 @@ This GitHub profile is the institutional entry point for AnnITech's engineering 
 
 <div align="center">
 
-**AnnITech** · Engineering · Technology · Intelligence
+**AnnITech** · Estrutura que entrega
 
 [GitHub institucional](https://github.com/annitech-br)
 
