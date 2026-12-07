@@ -60,6 +60,14 @@ A **AnnILab** é a frente experimental e de inovação social da AnnITech, dedic
 
 ---
 
+## Documentação institucional
+
+- [Diretrizes públicas de engenharia](ENGINEERING.md)
+- [Segurança e comunicação responsável](SECURITY.md)
+- [Código-fonte do portal institucional](docs/index.html)
+
+A documentação e o portal constituem uma base inicial de evolução institucional. O portal depende da ativação do GitHub Pages para ser acessado como site.
+
 ## About
 
 AnnITech is a Brazilian technology company focused on software engineering, cybersecurity, data intelligence and digital platforms. Founded in 2009, its work combines technical development, responsible innovation and organizational needs.
