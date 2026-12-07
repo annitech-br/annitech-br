@@ -4,7 +4,7 @@
 
 ## Parte I — Fundamentos socioambientais e tecnológicos
 
-[Apresentação e sumário geral](README.md) · [Referências](referencias.md) · [Transcrição do PDF](white-paper-v0.5.2.txt)
+[Apresentação e sumário geral](README.md) · [Referências](referencias.md) · [Transcrição do PDF](white-paper-v0.5.2.txt) · [Edição de referência no Zenodo](https://doi.org/10.5281/zenodo.24957494)
 
 > Edição web: formatação editorial da versão 0.5.2, sem revisão científica. O PDF diagramado é a edição de referência.
 
