@@ -25,7 +25,12 @@
 
 **[Acessar o registro do White Paper no Zenodo](https://zenodo.org/records/24957494)**
 
-Identificador do registro: `24957494`. O DOI e os metadados do depósito ainda aguardam conferência independente.
+| Identificador persistente | Acesso |
+| :--- | :--- |
+| DOI da versão 0.5.2 | [10.5281/zenodo.24957494](https://doi.org/10.5281/zenodo.24957494) |
+| DOI de todas as versões | [10.5281/zenodo.24957493](https://doi.org/10.5281/zenodo.24957493) |
+
+Para citações científicas desta edição, utilize o DOI da versão 0.5.2. O DOI de todas as versões identifica a coleção e aponta para a versão mais recente. Identificadores informados pelo autor a partir do registro Zenodo.
 
 ---
 
@@ -82,12 +87,12 @@ ETNOCLIMA proposes an interdisciplinary research and technology programme on env
 
 ## Como citar
 
-> PINHEIRO, Juan Pablo Muniz. *ETNOCLIMA: fundamentos epistemológicos, socioambientais, matemáticos e tecnológicos*. White Paper, v. I, versão 0.5.2. Rio de Janeiro, 2026.
+> PINHEIRO, Juan Pablo Muniz. *ETNOCLIMA: fundamentos epistemológicos, socioambientais, matemáticos e tecnológicos*. White Paper, v. I, versão 0.5.2. Rio de Janeiro, 2026. DOI: [10.5281/zenodo.24957494](https://doi.org/10.5281/zenodo.24957494).
 
 ## Nota editorial
 
-A edição web reorganiza o conteúdo da versão 0.5.2 em Markdown, com 26 seções, 19 tabelas, equações e referências. Não constitui nova edição científica. O PDF diagramado é a edição de referência e ainda precisa ser anexado neste diretório.
+A edição web reorganiza o conteúdo da versão 0.5.2 em Markdown, com 26 seções, 19 tabelas, equações e referências. Não constitui nova edição científica. O PDF diagramado é a edição de referência; consulte o [registro no Zenodo](https://doi.org/10.5281/zenodo.24957494).
 
-Proposta de pesquisa não revisada por pares. Afiliação formal, ORCID e DOI pendentes. Redação e revisão assistidas por IA; aprovação e responsabilidade autoral cabem ao autor.
+Proposta de pesquisa não revisada por pares. Afiliação formal e ORCID pendentes. Redação e revisão assistidas por IA; aprovação e responsabilidade autoral cabem ao autor.
 
-A hospedagem no repositório AnnITech é provisória e não altera a autoria, a identidade editorial nem a afiliação institucional do trabalho. A publicação não estabelece uma licença aberta de reutilização ou transferência de direitos autorais.
+A hospedagem no repositório AnnITech é provisória e não altera a autoria, a identidade editorial nem a afiliação institucional do trabalho. Para as condições de reutilização da publicação depositada, consulte a licença indicada no registro Zenodo.
